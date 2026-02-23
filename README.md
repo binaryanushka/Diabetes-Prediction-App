@@ -6,14 +6,6 @@ This project is built using Python, Machine Learning, and a web framework to pro
 
 ---
 
-## 🚀 Live Application
-
-Run locally at:
-
-http://localhost:8080/
-
----
-
 ## 📌 Features
 
 - User-friendly web interface
